@@ -1,4 +1,3 @@
-echo 'CompileFlags':
 CompileFlags:
   Add:
-    - -I${project_root}/onnxruntime/include' > .clangd
+    - -I/home/pj/Projects/Projects-E/High-Frequency-Cuda-Inference-Engine/onnxruntime/include
