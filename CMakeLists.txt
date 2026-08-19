@@ -13,9 +13,14 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -Werror -O3 -g -fsanitize=
 # Ensure the linker also knows to build with AddressSanitizer
 set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -fsanitize=address")
 
+# ONNX Runtime
+set(ONNX_RUNTIME_DIR "${CMAKE_SOURCE_DIR}/onnxruntime")
+include_directories(${ONNX_RUNTIME_DIR}/include)
+link_directories(${ONNX_RUNTIME_DIR}/lib)
+
 # Tell CMake to build an executable named 'engine' from main.cpp
 add_executable(engine
     main.cpp
 )
 
-
+target_link_libraries(engine onnxruntime)

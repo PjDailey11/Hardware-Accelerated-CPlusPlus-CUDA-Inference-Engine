@@ -1,7 +1,12 @@
+#include <chrono>
+#include <fstream>
 #include <iostream>
+#include <onnxruntime_cxx_api.h>
 
 int main() {
-  std::cout << "Hello" << std::endl;
-
+  // TODO: load resnet18.onnx
+  // TODO: create ONNX Runtime session
+  // TODO: run inference on dummy data
+  // TODO: measure latency
   return 0;
 }
