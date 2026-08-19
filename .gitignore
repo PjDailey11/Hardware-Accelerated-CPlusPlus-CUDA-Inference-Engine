@@ -11,3 +11,5 @@ venv/
 *.onnx
 *.onnx.data
 .omc/
+onnxruntime/
+onnxruntime-linux-x64-gpu_cuda13-1.28.1/

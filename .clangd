@@ -1,0 +1,4 @@
+echo 'CompileFlags':
+CompileFlags:
+  Add:
+    - -I${project_root}/onnxruntime/include' > .clangd
